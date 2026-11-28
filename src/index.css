@@ -1,0 +1,51 @@
+:root {
+  --jl-primary: #0b4f6c;
+  --jl-primary-dark: #073b52;
+  --jl-accent: #0ea5a4;
+  --jl-accent-dark: #0b7f7e;
+  --jl-accent-soft: #e6f7f6;
+  --jl-bg: #f3f7fb;
+  --jl-text: #172334;
+  --jl-muted: #64748b;
+  --jl-border: #dbe5ef;
+  --jl-card: #ffffff;
+  --jl-danger: #dc3545;
+  --jl-shadow: 0 10px 30px rgba(15, 61, 92, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--jl-text);
+  background-color: var(--jl-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--jl-bg);
+}
+
+a {
+  color: var(--jl-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--jl-accent-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

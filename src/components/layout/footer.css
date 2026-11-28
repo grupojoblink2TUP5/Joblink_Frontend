@@ -1,0 +1,79 @@
+.jl-footer {
+  background: #0b2f45;
+  color: #c4d6e3;
+  margin-top: 40px;
+}
+
+.jl-footer-inner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 44px 20px 24px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 32px;
+}
+
+.jl-footer h3 {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.jl-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.jl-footer p {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.jl-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.jl-footer li {
+  margin-bottom: 9px;
+}
+
+.jl-footer a {
+  color: #c4d6e3;
+  font-size: 0.92rem;
+}
+
+.jl-footer a:hover {
+  color: #9ef2ed;
+}
+
+.jl-footer-contact span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 9px;
+  font-size: 0.92rem;
+}
+
+.jl-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.82rem;
+  color: #8fa9bc;
+}
+
+@media (max-width: 800px) {
+  .jl-footer-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
