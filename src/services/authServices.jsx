@@ -19,3 +19,17 @@ export const registerUser = async ({ firstName, lastName, email, password }) =>
     { firstName, lastName, email, password },
     { auth: false }
   );
+
+export const forgotPassword = async ({ email }) =>
+  api.post(
+    '/authentication/forgot-password',
+    { email },
+    { auth: false }
+  );
+
+export const resetPassword = async ({ token, newPassword }) =>
+  api.post(
+    '/authentication/reset-password',
+    { token, newPassword },
+    { auth: false }
+  );

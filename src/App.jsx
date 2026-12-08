@@ -9,6 +9,8 @@ import MainLayout from './components/layout/MainLayout.jsx';
 import HomePage from './components/homePage/HomePage.jsx';
 import Login from './components/login/Login.jsx';
 import Register from './components/register/Register.jsx';
+import ForgotPassword from './components/passwordReset/ForgotPassword.jsx';
+import ResetPassword from './components/passwordReset/ResetPassword.jsx';
 import DashboardMain from './components/dashboard/DashboardMain.jsx';
 
 import JobOffers from './components/jobOffers/JobOffers.jsx';
@@ -237,6 +239,8 @@ function App() {
 
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/reset-password" element={<ResetPassword />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>

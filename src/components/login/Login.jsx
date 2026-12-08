@@ -100,7 +100,12 @@ const Login = () => {
           </Form.Group>
 
           <Form.Group className="mb-4">
-            <Form.Label>Contraseña</Form.Label>
+            <div className="d-flex justify-content-between align-items-center mb-2">
+              <Form.Label className="mb-0">Contraseña</Form.Label>
+              <Link to="/forgot-password" className="small fw-semibold">
+                ¿Olvidaste tu contraseña?
+              </Link>
+            </div>
             <PasswordField
               name="password"
               placeholder="Tu contraseña"
